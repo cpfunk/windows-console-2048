@@ -1,0 +1,56 @@
+﻿  2048.cpp
+  game_matrix.cpp
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\game_matrix.cpp(283,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  game_matrix_win.cpp
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\game_matrix_win.cpp(33,6): warning C4101: 'color': unreferenced local variable
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\game_matrix_win.cpp(77,54): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\game_matrix_win.cpp(82,54): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  scrap.cpp
+  funcurses.cpp
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(24,32): warning C4305: '=': truncation from 'single_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(24,32): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(25,32): warning C4305: '=': truncation from 'single_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(25,32): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(26,32): warning C4305: '=': truncation from 'single_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(26,32): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(27,32): warning C4305: '=': truncation from 'single_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(27,32): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(28,31): warning C4305: '=': truncation from 'single_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(28,31): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(29,31): warning C4305: '=': truncation from 'single_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(29,31): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(30,28): warning C4305: '=': truncation from 'single_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(30,28): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(31,28): warning C4305: '=': truncation from 'single_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(31,28): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(32,28): warning C4305: '=': truncation from 'single_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(32,28): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(33,28): warning C4305: '=': truncation from 'single_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(33,28): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(34,28): warning C4305: '=': truncation from 'single_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(34,28): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(36,32): warning C4305: '=': truncation from 'double_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(36,32): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(37,32): warning C4305: '=': truncation from 'double_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(37,32): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(38,32): warning C4305: '=': truncation from 'double_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(38,32): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(39,32): warning C4305: '=': truncation from 'double_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(39,32): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(40,31): warning C4305: '=': truncation from 'double_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(40,31): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(41,31): warning C4305: '=': truncation from 'double_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(41,31): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(42,28): warning C4305: '=': truncation from 'double_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(42,28): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(43,28): warning C4305: '=': truncation from 'double_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(43,28): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(44,28): warning C4305: '=': truncation from 'double_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(44,28): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(45,28): warning C4305: '=': truncation from 'double_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(45,28): warning C4309: '=': truncation of constant value
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(46,28): warning C4305: '=': truncation from 'double_border_chars' to 'char'
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\funcurses.cpp(46,28): warning C4309: '=': truncation of constant value
+  Generating Code...
+C:\Users\Chris\source\repos\2048\ConsoleApplication1\game_matrix.cpp(85,1): warning C4715: 'Game_matrix::add_rand_elem': not all control paths return a value
+  ConsoleApplication1.vcxproj -> C:\Users\Chris\source\repos\2048\x64\Debug\2048.exe
